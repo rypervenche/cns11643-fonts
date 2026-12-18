@@ -9,7 +9,7 @@ BOLD='\e[1m'
 temp_release_file="release_temp.txt"
 current_version=$(grep -oPm1 '(?<=版本：).*' release.txt)
 
-wget -qO $temp_release_file https://www.cns11643.gov.tw/opendata/release.txt
+wget -qO $temp_release_file https://data.cns11643.gov.tw/opendata/release.txt
 new_version=$(grep -oPm1 '(?<=版本：).*' $temp_release_file)
 
 echo
