@@ -19,8 +19,9 @@ if [[ "$current_version" == "$new_version" ]]; then
 else
   dos2unix $temp_release_file
   mv $temp_release_file release.txt
-  wget -O Fonts_Kai.zip https://www.cns11643.gov.tw/opendata/Fonts_Kai.zip
-  wget -O Fonts_Sung.zip https://www.cns11643.gov.tw/opendata/Fonts_Sung.zip
+  rm TW-*ttf
+  wget -O Fonts_Kai.zip https://data.cns11643.gov.tw/opendata/Fonts_Kai.zip
+  wget -O Fonts_Sung.zip https://data.cns11643.gov.tw/opendata/Fonts_Sung.zip
   for file in *zip; do
     unzip -o $file '*.ttf'
   done
