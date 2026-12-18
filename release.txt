@@ -2,33 +2,52 @@
 @檔案說明：
 
 1.檔案名稱：release.txt
-  版本：20260805
-  下載路徑：https://www.cns11643.gov.tw/opendata/release.txt
+  版本：20261028
+  下載路徑：https://data.cns11643.gov.tw/opendata/release.txt
 
 2.檔案名稱：Fonts_Kai.zip
-  版本：20260805
-  下載路徑：https://www.cns11643.gov.tw/opendata/Fonts_Kai.zip
+  版本：20261028
+  下載路徑：https://data.cns11643.gov.tw/opendata/Fonts_Kai.zip
 
 3.檔案名稱：Fonts_Sung.zip
-  版本：20260805
-  下載路徑：https://www.cns11643.gov.tw/opendata/Fonts_Sung.zip
+  版本：20261028
+  下載路徑：https://data.cns11643.gov.tw/opendata/Fonts_Sung.zip
 
 4.檔案名稱：MapingTables.zip
-  版本：20260805
-  下載路徑：https://www.cns11643.gov.tw/opendata/MapingTables.zip
+  版本：20261028
+  下載路徑：https://data.cns11643.gov.tw/opendata/MapingTables.zip
 
 5.檔案名稱：Properties.zip
-  版本：20260805
-  下載路徑：https://www.cns11643.gov.tw/opendata/Properties.zip
+  版本：20261028
+  下載路徑：https://data.cns11643.gov.tw/opendata/Properties.zip
 
 6.檔案名稱：Voice.zip
   版本：20250113
-  下載路徑：https://www.cns11643.gov.tw/opendata/Voice.zip
+  下載路徑：https://data.cns11643.gov.tw/opendata/Voice.zip
 
 ================================================================================
 @更新日誌：
 --------------------------------------------------------------------------------
-更新日期：2026-08-05(最新)
+更新日期：2026-10-28(最新)
+更新項目：
+1.新增字型檔：
+  新增全字庫正宋體Ext-G(TW-Sung-Ext-G.ttf)、全字庫正楷體Ext-G(TW-Kai-Ext-G.ttf)，對應至Unicode的第3字面。
+2.新增字形：
+ (1)新增暫編戶政姓名用字共 2 字：16-7E75、17-2176
+ (2)新增文書及其他用字(本土語言)共 23 字：19-4071~19-4129
+3.修正字形：
+ (1)正宋體 TW-Sung-Ext-B.ttf 修正 937 字。
+ (2)正宋體 TW-Sung-Plus.ttf 修正 U+FF92A 之字符型。
+ (3)正楷體 TW-Kai-Ext-B.ttf 修正 2,100 字。
+ (4)正楷體 TW-Kai-Plus.ttf 修正 U+FF92A 之字符型。
+4.碼位異動:
+ (1)關閉 7 個 CNS 11643 碼位。
+ (2)CNS 11643 與 Unicode 對照更新 1,617 字。
+
+詳細資料請參考
+https://www.cns11643.gov.tw/newsList.jsp?ID=1&ID2=272
+--------------------------------------------------------------------------------
+更新日期：2026-08-05
 更新項目：
 1.新增暫編戶政姓名用字 1 字：16-7E76
 2.修正字形：
@@ -47,26 +66,6 @@
 2.修正字形：
  (1)正宋體 TW-Sung-Ext-B-98_1.ttf 修正 U+29BE4 之字符型。
  (2)正楷體 TW-Kai-Plus-98_1.ttf 修正 U+F03A6 之字符型。
---------------------------------------------------------------------------------
-更新日期：2026-03-18
-更新項目：
-1.字形修正：
- (1)正宋體 TW-Sung-98_1.ttf 修正 U+38A4 之字符型。
- (2)正宋體 TW-Sung-Plus-98_1.ttf 修正 U+FAE3D 之字符型。
- (3)正楷體 TW-Kai-98_1.ttf 修正 U+38A4 之字符型。
-2.碼位異動：
-  CNS 11643 與 Unicode 對照更新 1 字(19-3B28)
-
---------------------------------------------------------------------------------
-更新日期：2026-03-16
-更新項目：
-1.新增文獻用字 1 字： 19-4060
-2.字形修正：
- (1)正楷體 TW-Kai-Ext-B-98_1.ttf 修正 1 字。
- (2)正楷體 TW-Kai-Plus-98_1.ttf 修正 447 字。
-詳細資料請參考
-https://www.cns11643.gov.tw/newsList.jsp?ID=0&ID2=266 
-
 --------------------------------------------------------------------------------
 
 ================================================================================
